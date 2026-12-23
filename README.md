@@ -3,9 +3,8 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/akuntestinger/wrap-to-melt-cheeseburger/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/akuntestinger/wrap-to-melt-cheeseburger/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 
-One-line McDonald's-style cheeseburger recipe:
-
-> Toast soft plain bun; sear thin 45g beef patty with salt & pepper, top American cheese, 2 pickles, diced onion, ketchup & mustard; wrap 1 min to melt.
+A single line, 150 characters, for a classic fast-food cheeseburger.
+The trick is the finish: wrap the assembled burger for one minute so the American cheese melts into the soft bun.
 
 ## Run it
 
@@ -13,4 +12,5 @@ One-line McDonald's-style cheeseburger recipe:
 python3 main.py
 ```
 
-Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+The program writes `entry.txt` under `$MAKEFUN_OUTPUT_DIR`, defaulting to `/output`.
+Entry text is fixed; every run writes identical bytes.
